@@ -3,8 +3,9 @@
 // 1. Upload images to client/src/assets/project-images/
 // 2. Import them here and add to the projects array
 
-// MK Trio project images
-import customHome1 from '@/assets/project-images/custom-homes/WhatsApp Image 2025-06-19 at 8.24.02 AM (1).jpeg';
+// Example of how to import local images:
+// import customHome1 from '@/assets/project-images/custom-homes/modern-home-1.jpg';
+// import renovation1 from '@/assets/project-images/renovations/kitchen-renovation-1.jpg';
 
 export interface Project {
   id: number;
@@ -18,10 +19,10 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 1,
-    title: "MK Trio Custom Home",
-    location: "Toronto, ON",
+    title: "Modern Luxury Home",
+    location: "Vaughan, ON",
     category: "custom-home",
-    image: customHome1,
+    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
   },
   {
     id: 2,
