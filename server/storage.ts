@@ -38,7 +38,9 @@ export class MemStorage implements IStorage {
   async createConsultation(insertConsultation: InsertConsultation): Promise<Consultation> {
     const id = randomUUID();
     const consultation: Consultation = { 
-      ...insertConsultation, 
+      ...insertConsultation,
+      projectDescription: insertConsultation.projectDescription ?? null,
+      service: insertConsultation.service ?? null,
       id,
       createdAt: new Date()
     };

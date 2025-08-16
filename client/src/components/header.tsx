@@ -22,7 +22,14 @@ export function Header() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
+      const headerOffset = 80; // Account for fixed header
+      const elementPosition = element.offsetTop;
+      const offsetPosition = elementPosition - headerOffset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: "smooth"
+      });
     }
   };
 
@@ -63,20 +70,23 @@ export function Header() {
             </DropdownMenu>
 
             <button
+              type="button"
               onClick={() => scrollToSection("projects")}
-              className="text-secondary hover:text-accent transition-colors"
+              className="text-secondary hover:text-accent transition-colors cursor-pointer"
             >
               Projects
             </button>
             <button
+              type="button"
               onClick={() => scrollToSection("process")}
-              className="text-secondary hover:text-accent transition-colors"
+              className="text-secondary hover:text-accent transition-colors cursor-pointer"
             >
               Process
             </button>
             <button
+              type="button"
               onClick={() => scrollToSection("contact")}
-              className="text-secondary hover:text-accent transition-colors"
+              className="text-secondary hover:text-accent transition-colors cursor-pointer"
             >
               Contact
             </button>
@@ -112,50 +122,55 @@ export function Header() {
           <div className="md:hidden py-4 border-t">
             <div className="flex flex-col space-y-4">
               <button
+                type="button"
                 onClick={() => {
                   scrollToSection("home");
                   setIsMenuOpen(false);
                 }}
-                className="text-left text-secondary hover:text-accent transition-colors"
+                className="text-left text-secondary hover:text-accent transition-colors cursor-pointer"
               >
                 Home
               </button>
               {services.map((service) => (
                 <button
                   key={service.id}
+                  type="button"
                   onClick={() => {
                     scrollToSection(service.id);
                     setIsMenuOpen(false);
                   }}
-                  className="text-left text-secondary hover:text-accent transition-colors pl-4"
+                  className="text-left text-secondary hover:text-accent transition-colors pl-4 cursor-pointer"
                 >
                   {service.name}
                 </button>
               ))}
               <button
+                type="button"
                 onClick={() => {
                   scrollToSection("projects");
                   setIsMenuOpen(false);
                 }}
-                className="text-left text-secondary hover:text-accent transition-colors"
+                className="text-left text-secondary hover:text-accent transition-colors cursor-pointer"
               >
                 Projects
               </button>
               <button
+                type="button"
                 onClick={() => {
                   scrollToSection("process");
                   setIsMenuOpen(false);
                 }}
-                className="text-left text-secondary hover:text-accent transition-colors"
+                className="text-left text-secondary hover:text-accent transition-colors cursor-pointer"
               >
                 Process
               </button>
               <button
+                type="button"
                 onClick={() => {
                   scrollToSection("contact");
                   setIsMenuOpen(false);
                 }}
-                className="text-left text-secondary hover:text-accent transition-colors"
+                className="text-left text-secondary hover:text-accent transition-colors cursor-pointer"
               >
                 Contact
               </button>
