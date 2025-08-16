@@ -1,31 +1,7 @@
 import { Button } from "@/components/ui/button";
+import { getFeaturedProjects } from "@/data/projects";
 
-const projects = [
-  {
-    id: 1,
-    title: "Modern Luxury Home",
-    location: "Vaughan, ON",
-    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
-  },
-  {
-    id: 2,
-    title: "Contemporary Interior",
-    location: "Toronto, ON",
-    image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
-  },
-  {
-    id: 3,
-    title: "Designer Kitchen",
-    location: "Mississauga, ON",
-    image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
-  },
-  {
-    id: 4,
-    title: "Grand Entrance",
-    location: "Richmond Hill, ON",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
-  },
-];
+const projects = getFeaturedProjects();
 
 export function ProjectsGallery() {
   return (
