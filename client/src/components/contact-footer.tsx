@@ -81,11 +81,11 @@ export function ContactFooter() {
             <div className="space-y-4 mb-8">
               <div className="flex items-center">
                 <Phone className="text-accent mr-4 h-5 w-5" />
-                <span>(416) 891-8900</span>
+                <span>(647) 778-5781</span>
               </div>
               <div className="flex items-center">
                 <Mail className="text-accent mr-4 h-5 w-5" />
-                <span>info@mktrio.ca</span>
+                <span>moekarakra92@gmail.com</span>
               </div>
               <div className="flex items-center">
                 <MapPin className="text-accent mr-4 h-5 w-5" />

@@ -96,14 +96,8 @@ export function Header() {
           <div className="flex items-center space-x-4">
             <div className="hidden lg:block text-right">
               <div className="text-sm text-gray-600">CALL:</div>
-              <div className="font-semibold text-primary">(416) 891-8900</div>
+              <div className="font-semibold text-primary">(647) 778-5781</div>
             </div>
-            <Button
-              onClick={() => scrollToSection("contact")}
-              className="bg-accent text-white hover:bg-accent/90"
-            >
-              Get Started
-            </Button>
             
             {/* Mobile Menu Button */}
             <Button
